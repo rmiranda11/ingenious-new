@@ -16,6 +16,8 @@
     "axios": "^1.11.0",
     "bootstrap": "^5.3.7",
     "env": "^0.0.2",
+    "express": "^5.1.0",
+    "node": "^24.6.0",
     "react": "^19.1.1",
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.1.1",

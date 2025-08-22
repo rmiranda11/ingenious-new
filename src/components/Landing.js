@@ -11,13 +11,13 @@ import "../public/CSS/Landing.css";
 const theme = createTheme({
   palette: {
     primary: {
-      main: cyan[700],
+      main: "#078109ff",
     },
     secondary: {
-      main: "#12bcebff",
+      main: "#1483f9",
     },
     tertiary: {
-      main: "#4cfa4fff",
+      main: "#078109ff",
     },
   },
 });
@@ -64,7 +64,7 @@ const Landing = () => {
               <Button
                 href="tel:773-576-3223"
                 variant="contained"
-                color="tertiary"
+                color="secondary"
                 size="large"
                 startIcon={<PhoneIcon />}
                 className="cta-btn"
@@ -135,7 +135,7 @@ const Landing = () => {
           ></img>
 
           <div className="main-slides-text">
-            <p>
+            <p className="main-slides-header">
               <a>Precision</a>
             </p>
             <span className="accent-bar"></span>
@@ -164,7 +164,7 @@ const Landing = () => {
           ></img>
 
           <div className="main-slides-text ">
-            <p>
+            <p className="main-slides-header">
               <a>Reliability</a>
             </p>
             <span className="accent-bar"></span>
@@ -193,7 +193,7 @@ const Landing = () => {
           ></img>
 
           <div className="main-slides-text">
-            <p>
+            <p className="main-slides-header">
               <a>Experience</a>
             </p>
             <span className="accent-bar"></span>
