@@ -255,10 +255,10 @@ html {
         position: relative; 
         color: #e8f3ff;
         font-size:8vw;
-        padding:1em .7em 0;
+        padding:1rem .7em .5rem;
         text-align: center;
         font-weight: bold;
-        margin: 2vh 0;
+        margin: 2rem 0 1rem;
         text-align: center;
         font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
@@ -291,7 +291,7 @@ html {
     .about-1-img{
         height:33vh;
         margin: 1rem .5rem 1rem 1rem;
-        /* border-radius: 90%; */
+        border-radius: 90%; 
         display: flex;
         justify-content: center;
         margin: 0 auto;
@@ -328,21 +328,22 @@ html {
         margin:1rem .5rem;
     }
 
-    .about-img{
-        height:55vh;
-        width:35vh;
-        display: flex;
-        justify-content: center;
-        margin: 0 auto;
-        border:#e8f3ff solid .3rem;
-    }
+.about-img {
+  width: 100%;            /* let it fill the container width */
+  max-width: 600px;       /* prevent it from getting too large on desktop */
+  height: auto;           /* keeps aspect ratio */
+  margin: 0 auto;
+  display: block;         /* centers the image */
+  border: #e8f3ff solid 0.3rem;
+  border-radius: 8px;     /* optional: soften corners */
+}
         
     .about-text {
         color: white;
         padding: 1rem .75rem;
         font-size: 1.0rem;
-        margin: 2rem 1rem;
-        text-align: justify;
+        margin: .5rem 1rem 2rem;
+        text-align: center;
         font-size: 1rem;
         line-height: 2rem;
     }

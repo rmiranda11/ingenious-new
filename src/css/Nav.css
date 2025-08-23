@@ -133,22 +133,21 @@
         position: sticky;
         top: 0;
         z-index: 20;
-        min-width: 391px;
     }
 
     .logo {
-    margin-top: -1.5rem;
-    max-width: 250px;
+        margin-top: -1.1rem;
+        max-width: 200px;
     }
 
     .nav-menu {
         display: flex;
         flex-direction: column;
         width: 100%;
-        border-top: 1pxsolid #fff;
+        border-top: 1px solid #fff;
         position: absolute;
         top: 100px;
-        left: -110%;
+        left: -100%;
         opacity: 1;
         transition: all 0.5s ease;
     }
@@ -161,20 +160,27 @@
         z-index: 1;
     }
 
-    .nav-item.active {
-        color: #60A561;
-        border: none;
+    .nav-menu.active {
+        z-index: 10;
+        background: #8ff9b8;
+        left: 0px;
+        opacity: 1;
+        transition: all 0.5s ease;
+        z-index: 1;
     }
+
 
     .nav-icon {
         display: block;
         position: absolute;
-        top: 0;
-        right: 0;
-        transform: translate(-100%, 60%);
-        font-size: 1.8rem;
+        right: 2rem;
+        top: 45%;
+        transform: translateY(-50%);
+        font-size: 2rem;
         cursor: pointer;
         color: #60A561;
+        z-index: 100;
+        /* above the sliding menu */
     }
 
     .nav-item:hover {
@@ -261,8 +267,8 @@ and (-webkit-min-device-pixel-ratio: 1) {
     }
 
     .logo {
-    margin-top: -1.5rem;
-    max-width: 250px;
+        margin-top: -1.5rem;
+        max-width: 250px;
     }
 
     .nav-menu {
@@ -278,7 +284,7 @@ and (-webkit-min-device-pixel-ratio: 1) {
     }
 
     .nav-menu.active {
-        background: #D3EBE9;
+        background: #d3d6eb;
         left: 0px;
         opacity: 1;
         transition: all 0.5s ease;

@@ -264,7 +264,7 @@ body {
     }
 
     .main-img {
-        height: 750px;
+        height: 700px;
         width: 100%;
         background-image: url("../images/home-edited-1.jpg");
         background-repeat: no-repeat;
@@ -436,14 +436,15 @@ body {
         color: white;
         padding: 0rem;
         padding: 1.5rem;
-        line-height: 2.5vh;
+        line-height: 3.5vh;
     }
 
     .main-slides-header{
-        font-size: 2vh;
+        font-size: 2.5vh;
+        font-weight:bold;
         color: white;
         padding: 0rem;
-        line-height: 1.6;
+        line-height: 1.9rem;
     }
 
     .footer {

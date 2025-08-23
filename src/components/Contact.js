@@ -142,6 +142,7 @@ class Contact extends React.Component {
                   allowfullscreen=""
                   loading="lazy"
                   referrerpolicy="no-referrer-when-downgrade"
+                  className="google-maps"
                 ></iframe>
               </li>
               <br />

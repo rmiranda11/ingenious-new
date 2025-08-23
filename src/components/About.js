@@ -13,19 +13,19 @@ const About = () => {
           <div className="about-us-container">
             <h2 className="about-title">About Us</h2>
             <p className="about-text">
-              “Founded in Chicago, Ingenious Construction has been proudly
-              serving the Chicagoland area for over 5 years, supported by more
+              Founded in Chicago, Ingenious Construction has been proudly
+              serving the Chicagoland area and Indiana for over 5 years, supported by more
               than 25 years of carpentry experience. Our team is dedicated to
               delivering precision, reliability, and long-lasting craftsmanship.
               From planning through completion, we work closely with our clients
               to ensure every detail matches their vision and exceeds
-              expectations.”
+              expectations.
             </p>
             <div className="store-img-container">
                   <img
                     src={require("../public/images/chicago.png")}
                     className="about-img"
-                    alt="Fine Line Therapy's floor"
+                    alt="Chicago under construction"
                   ></img>
             </div>
           </div>
@@ -38,7 +38,7 @@ const About = () => {
             <img
               src={require("../public/images/ing-stock-1.jpg")}
               className="about-1-img"
-              alt="Fine Line Therapist, Yanni Anastos"
+              alt="Ingenious Construction, Pedro Zavala"
             ></img>
             <div className="about-1-text-container">
               <h2 className="about-1-title">Pedro Zavala</h2>

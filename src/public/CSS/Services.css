@@ -210,9 +210,9 @@
 .services-title{
     position: relative;
     font-size:1.9rem;
-    color:black;
+    color:white;
     font-family: 'Oswald', sans-serif;
-    text-shadow: white .1rem .1rem .1rem;
+    text-shadow: black .1rem .1rem .1rem;
     text-transform: uppercase;
     /* opacity:100; */
 
@@ -229,7 +229,7 @@
 .services-intro{
     position: relative;
     font-size:1.2rem;
-    color:black;
+    color:white;
     font-family: 'Lato', sans-serif;
     /* text-shadow: ivory .1rem .1rem .1rem; */
     font-weight: 550;
