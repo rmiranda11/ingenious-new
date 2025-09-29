@@ -157,86 +157,106 @@ html {
 ------------------- Start mobile ------------------------------------------
 /////////////////////////////////////////////////////////////////////////// */
 @media only screen and (max-device-width: 767px) {
-  .about-title {
-    font-size: 6vw; /* bigger relative to screen */
-    margin: 5vh 0 2vh;
-    padding: .5rem;
-  }
+    .about-title {
+        font-size: 6vw;
+        /* bigger relative to screen */
+        margin: 0vh 0 2vh;
+        padding: 3.5rem .5rem 0;
+    }
 
-  .about-img {
-    height: auto;
-    width: 90%;
-    margin: 2rem auto;
-    border-width: .2rem;
-  }
+    .about-img {
+        height: 13rem;
+        width: 110%;
+        margin: 2rem auto;
+        border-width: .2rem;
+    }
 
-  .about-text {
-    padding: 1rem;
-    margin: 1rem auto;
-    font-size: 1rem;
-    line-height: 1.6rem;
-  }
+    .about-text {
+        position: relative;
+        color: rgb(235, 243, 246);
+        font-size: 1.1rem;
+        line-height: 25px;
+        text-shadow: rgb(181, 181, 205) 2px 1px 20px;
+        /* padding: 2rem 2rem; */
+        z-index: 1;
+        max-width: 100%;
+        margin: .5rem auto;
+        box-sizing: border-box;
+        padding: 2rem 2rem;
+        text-align: center;
+    }
 
-  .about-1-text-container{
-    border-radius: 0;
-  }
+    .about-us-container {
+        background-color: rgb(32, 65, 95);
+    }
 
-  .about-emp-1 {
-    flex-direction: column; /* stack image/text */
-    aspect-ratio: auto; /* free height */
-    margin: 5vh 0 0;
-  }
+    .about-1-text-container {
+        border-radius: 0;
+    }
 
-  .about-emp-1 {
-    background-color: #706a9f;
-    background-image: url("../public/images/forest.jpeg");
-    background-repeat: no-repeat;
-    background-image: none;
-    /* background-size: 100%; */
-    height: 800vh;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-}
+    .about-emp-1 {
+        flex-direction: column;
+        /* stack image/text */
+        aspect-ratio: auto;
+        /* free height */
+        margin: 8vh 0 0;
+    }
 
-  .about-1-img {
-    max-width: 60%;
-    height: auto;
-    margin: 1rem auto;
-    box-shadow: white 0px 0px 20px;
-  }
+    .about-emp-1 {
+        background-color: #6e95a8;
+        background-image: url("../public/images/forest.jpeg");
+        background-repeat: no-repeat;
+        background-image: none;
+        /* background-size: 100%; */
+        min-height: 100vh;
+        /* section at least full screen */
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
 
-  .about-1-title {
-    font-size: 2rem;
-    margin: .5rem 0;
-  }
+    .about-1-img {
+        max-width: 60%;
+        height: auto;
+        margin: 2rem auto;
+        box-shadow: white 0px 0px 20px;
+    }
 
-  .about-1-quote-1 {
-    position: relative;
-    color: rgb(232, 155, 165);
-    font-size: 1.1rem;
-    line-height: 25px;
-    text-shadow: rgb(181, 181, 205) 2px 1px 20px;
-    padding: 2rem 2rem;
-    z-index: 1;
-    max-width: 100%;
-    margin: 1rem auto;
-    box-sizing: border-box;
-    padding: 3rem 3rem;
-}
+    .about-1-title {
+        font-size: 2rem;
+        margin: .5rem 0;
+    }
 
-.about-1-quote-1::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: rgba(0, 0, 0, 0.665);
-    border-radius: 4px;
-    z-index: -1;
-    border-radius: 20px;
-}
+    .about-1-quote-1 {
+        position: relative;
+        color: rgb(155, 210, 232);
+        font-size: clamp(1rem, 2vw, 1.6rem);
+        line-height: 1.5;
+        /* relative instead of fixed px */
+        text-shadow: rgb(181, 181, 205) 2px 1px 20px;
+        font-weight: bolder;
+        font-family: cursive;
+
+        /* responsive sizing */
+        padding: 1.5rem 2rem;
+        margin: 1rem auto;
+        max-width: 90%;
+        /* keeps inside parent */
+        box-sizing: border-box;
+        z-index: 1;
+    }
+
+    .about-1-quote-1::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* shorthand for top/left/right/bottom 0 */
+        background-color: rgba(0, 0, 0, 0.665);
+        border-radius: 20px;
+        z-index: -1;
+        /* ensures it stays behind text */
+    }
 }
 
 
@@ -247,49 +267,49 @@ html {
 /* ////////////////////////////////////////// Start IPAD ///////////////////////////////////////////// */
 
 
-@media only screen and (min-device-width: 768px) 
-  and (max-device-width: 1224px) 
-  and (-webkit-min-device-pixel-ratio: 1) {
-  
-    body{
-            background-color: #21282f;
+@media only screen and (min-device-width: 768px) and (max-device-width: 1224px) and (-webkit-min-device-pixel-ratio: 1) {
+
+    body {
+        background-color: #21282f;
 
     }
-  .about-title {
-    font-size: 3vw;
-  }
 
-  .about-img {
-    height: 50vh;
-    margin: 2rem auto;
-  }
+    .about-title {
+        font-size: 3vw;
+    }
 
-  .about-text {
-    padding: 1rem 3rem;
-    margin: 2rem 5rem 0;
-    font-size: 1.3rem;
-  }
+    .about-img {
+        height: 50vh;
+        margin: 2rem auto;
+    }
 
-  .about-emp-1 {
-    flex-direction: row; /* side by side still works */
-    margin: 7vh 0 0;
-  }
+    .about-text {
+        padding: 1rem 3rem;
+        margin: 2rem 5rem 0;
+        font-size: 1.3rem;
+    }
 
-  .about-1-img {
-    max-width: 22%;
-    height: auto;
-    margin: auto 1rem;
-  }
+    .about-emp-1 {
+        flex-direction: row;
+        /* side by side still works */
+        margin: 7vh 0 0;
+    }
 
-  .about-1-title {
-    font-size: 2.5rem;
-    margin: .5rem 0 -1rem;
-  }
+    .about-1-img {
+        max-width: 22%;
+        height: auto;
+        margin: auto 1rem;
+    }
 
-  .about-1-quote-1 {
-    font-size: 1rem;
-    padding: 2rem;
-    line-height: 23px;
-  }
+    .about-1-title {
+        font-size: 2.5rem;
+        margin: .5rem 0 -1rem;
+    }
+
+    .about-1-quote-1 {
+        font-size: 1rem;
+        padding: 2rem;
+        line-height: 23px;
+    }
 
 }

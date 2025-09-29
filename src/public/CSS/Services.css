@@ -262,31 +262,23 @@
     display: flex;
     justify-self: center;
 }
-.btn-group{
-    margin-top:-1rem;
-    text-align: center;
-    /* margin-left:1em; */
-    width:20em;
-    /* margin-bottom:2rem; */
+.btn-group,
+.services-btn-group {
+  display: flex;
+  flex-wrap: wrap;       /* let buttons wrap nicely */
+  justify-content: center;
+  margin: 1.5rem auto;   /* center horizontally */
+  width: 100%;           /* full width of parent */
+  max-width: 22rem;      /* limit max width on large screens */
 }
 
-.services-btn-group{
-    margin:1em;
-    width:4em;
-    flex-wrap: wrap;    
-    display: flex;
-    justify-self: center;
-    /* margin-left:.5em; */
-    margin:0 auto;
-    margin-top:2em;
-    width:20em;
-
-    /* justify-content: center; */
-}
-
-.service-btn{
-    width:20em;
-    font-size:.9rem;
+.service-btn {
+  flex: 1 1 auto;        /* full width by default */
+  max-width: none;      /* prevent oversized buttons */
+  padding: 0.75rem 1rem; /* better touch target */
+  font-size: 1rem;
+  border-radius: 6px;    /* smooth corners */
+  text-align: center;
 }
 
 .card{
